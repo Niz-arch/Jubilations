@@ -113,7 +113,7 @@ int main(){
         gridy.Update();
         ClearBackground(WHITE);
         BeginMode3D(camera);
-        DrawGrid(GRID_SIZE*10, SPACING);
+        // DrawGrid(GRID_SIZE*10, SPACING);
         gridy.Draw();
         EndMode3D();
         EndDrawing();
