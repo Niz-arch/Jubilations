@@ -1,6 +1,4 @@
 #include "MyFunctions.h"
-#include <cmath>
-#include <raylib.h>
 
 int randInt(int start, int finish){
     std::random_device rd;
